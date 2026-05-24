@@ -1,0 +1,4 @@
+﻿  源.cpp
+D:\Desktop\C++Project\数据结构\MajorHM_1_1\源.cpp(181,10): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\Desktop\C++Project\数据结构\MajorHM_1_1\源.cpp(193,10): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  MajorHM_1.vcxproj -> D:\Desktop\C++Project\数据结构\MajorHM_1_1\x64\Debug\MajorHM_1_1.exe
